@@ -1,0 +1,1097 @@
+[
+  {
+    "pnl_percentage": 6.73,
+    "indicators_at_entry": {
+      "price_action": {
+        "sma_20": 90.53832747953564,
+        "sma_50": 90.4710757467666,
+        "sma_200": 0.0,
+        "ema_9": 90.08794246785186,
+        "ema_21": 90.48585201845239,
+        "price_above_sma20": 0,
+        "price_above_sma50": 0,
+        "price_above_sma200": 1
+      },
+      "momentum": {
+        "rsi": 42.72401350153064,
+        "rsi_oversold": 0,
+        "rsi_overbought": 0,
+        "stoch_k": 22.027270234727972,
+        "stoch_d": 19.61427674334034,
+        "cci": -106.39670452395411,
+        "mfi": 54.38853751881152,
+        "williams_r": -77.97272976527202
+      },
+      "trend": {
+        "macd": -0.34872050183676606,
+        "macd_signal": -0.19900012684738116,
+        "macd_histogram": -0.1497203749893849,
+        "macd_bullish": 0,
+        "macd_cross_up": 0,
+        "adx": 10.038593532545175,
+        "adx_strong": 0,
+        "plus_di": 24.78949227681662,
+        "minus_di": 30.264981979399835,
+        "di_bullish": 0
+      },
+      "volatility": {
+        "bb_upper": 91.98824566166688,
+        "bb_middle": 90.53832747953564,
+        "bb_lower": 89.0884092974044,
+        "bb_width": 0.03202882629920387,
+        "bb_position": 0.17842272010041613,
+        "atr": 1.2183427432622647,
+        "atr_percent": 1.3596694207593014,
+        "volatility_high": 0
+      },
+      "volume": {
+        "volume": 4939311.0,
+        "volume_sma": 3016206.75,
+        "volume_ratio": 1.6375903276524395,
+        "obv": -28202725.0,
+        "obv_slope": -210683.4,
+        "ad": 11357721.835551737,
+        "adosc": -4094743.038480431,
+        "volume_spike": 1
+      },
+      "patterns": {
+        "cdl_doji": 0,
+        "cdl_hammer": 0,
+        "cdl_engulfing": 0,
+        "cdl_morningstar": 0,
+        "cdl_three_soldiers": 0
+      },
+      "structure": {
+        "pivot": 89.57645174290387,
+        "r1": 90.43432064984356,
+        "r2": 91.26283531032485,
+        "s1": 88.74793708242258,
+        "s2": 87.8900681754829,
+        "daily_range": 1.6863835674209753,
+        "close_position": 0.5261099375836993
+      }
+    }
+  },
+  {
+    "pnl_percentage": -2.55,
+    "indicators_at_entry": {
+      "price_action": {
+        "sma_20": 89.14134312394727,
+        "sma_50": 90.17268291789334,
+        "sma_200": 0.0,
+        "ema_9": 88.47691051496689,
+        "ema_21": 88.99447636668259,
+        "price_above_sma20": 0,
+        "price_above_sma50": 0,
+        "price_above_sma200": 1
+      },
+      "momentum": {
+        "rsi": 48.29731470764746,
+        "rsi_oversold": 0,
+        "rsi_overbought": 0,
+        "stoch_k": 66.7918616928676,
+        "stoch_d": 63.3939292099046,
+        "cci": 1.1819764228145577,
+        "mfi": 51.79294421299466,
+        "williams_r": -33.2081383071324
+      },
+      "trend": {
+        "macd": -0.6401229973963467,
+        "macd_signal": -0.7379664314057174,
+        "macd_histogram": 0.09784343400937068,
+        "macd_bullish": 1,
+        "macd_cross_up": 0,
+        "adx": 13.242322194868256,
+        "adx_strong": 0,
+        "plus_di": 26.64088578642395,
+        "minus_di": 25.041865737167555,
+        "di_bullish": 1
+      },
+      "volatility": {
+        "bb_upper": 92.15078664337409,
+        "bb_middle": 89.14134312394727,
+        "bb_lower": 86.13189960452044,
+        "bb_width": 0.06752071292536664,
+        "bb_position": 0.47395428284981583,
+        "atr": 1.215910881090179,
+        "atr_percent": 1.366428794206377,
+        "volatility_high": 0
+      },
+      "volume": {
+        "volume": 4267727.0,
+        "volume_sma": 3251461.65,
+        "volume_ratio": 1.312556462106819,
+        "obv": -40371574.0,
+        "obv_slope": 24035.4,
+        "ad": 10462980.997848887,
+        "adosc": -755571.7858648412,
+        "volume_spike": 0
+      },
+      "patterns": {
+        "cdl_doji": 0,
+        "cdl_hammer": 0,
+        "cdl_engulfing": 0,
+        "cdl_morningstar": 0,
+        "cdl_three_soldiers": 0
+      },
+      "structure": {
+        "pivot": 89.24337739586493,
+        "r1": 89.62368387460086,
+        "r2": 90.26279085462734,
+        "s1": 88.60427041583844,
+        "s2": 88.22396393710251,
+        "daily_range": 1.0194134587624148,
+        "close_position": 0.11919204754554734
+      }
+    }
+  },
+  {
+    "pnl_percentage": 9.17,
+    "indicators_at_entry": {
+      "price_action": {
+        "sma_20": 88.4451703420931,
+        "sma_50": 90.01355380970453,
+        "sma_200": 0.0,
+        "ema_9": 89.38949253162701,
+        "ema_21": 89.14100554259035,
+        "price_above_sma20": 1,
+        "price_above_sma50": 1,
+        "price_above_sma200": 1
+      },
+      "momentum": {
+        "rsi": 56.105010798168856,
+        "rsi_oversold": 0,
+        "rsi_overbought": 0,
+        "stoch_k": 78.45428861240414,
+        "stoch_d": 71.91897167648823,
+        "cci": 138.2009143871905,
+        "mfi": 53.70188955380094,
+        "williams_r": -21.545711387595865
+      },
+      "trend": {
+        "macd": 0.0400051043801426,
+        "macd_signal": -0.2739028065207143,
+        "macd_histogram": 0.3139079109008569,
+        "macd_bullish": 1,
+        "macd_cross_up": 0,
+        "adx": 14.150061790531959,
+        "adx_strong": 0,
+        "plus_di": 40.688162013938914,
+        "minus_di": 23.710078375103187,
+        "di_bullish": 1
+      },
+      "volatility": {
+        "bb_upper": 90.86018713006521,
+        "bb_middle": 88.4451703420931,
+        "bb_lower": 86.030153554121,
+        "bb_width": 0.054610484182034395,
+        "bb_position": 0.8985801890147205,
+        "atr": 1.3403605837381913,
+        "atr_percent": 1.4831866194423498,
+        "volatility_high": 0
+      },
+      "volume": {
+        "volume": 1086365.0,
+        "volume_sma": 3148239.2,
+        "volume_ratio": 0.3450706668032086,
+        "obv": -30924853.0,
+        "obv_slope": 715436.6,
+        "ad": 24995041.109727565,
+        "adosc": 5587995.372837033,
+        "volume_spike": 0
+      },
+      "patterns": {
+        "cdl_doji": 0,
+        "cdl_hammer": 0,
+        "cdl_engulfing": 0,
+        "cdl_morningstar": 0,
+        "cdl_three_soldiers": 0
+      },
+      "structure": {
+        "pivot": 90.64365198806273,
+        "r1": 91.21302702146036,
+        "r2": 92.05572800518031,
+        "s1": 89.80095100434278,
+        "s2": 89.23157597094514,
+        "daily_range": 1.4120760171175846,
+        "close_position": 0.20965520233083235
+      }
+    }
+  },
+  {
+    "pnl_percentage": 9.76,
+    "indicators_at_entry": {
+      "price_action": {
+        "sma_20": 90.28405243069315,
+        "sma_50": 89.91036041318127,
+        "sma_200": 0.0,
+        "ema_9": 91.43499370349345,
+        "ema_21": 90.67829517657688,
+        "price_above_sma20": 1,
+        "price_above_sma50": 1,
+        "price_above_sma200": 1
+      },
+      "momentum": {
+        "rsi": 52.546451597031535,
+        "rsi_oversold": 0,
+        "rsi_overbought": 0,
+        "stoch_k": 48.10130142734475,
+        "stoch_d": 58.034718775374756,
+        "cci": 51.888765612038426,
+        "mfi": 58.89208788902633,
+        "williams_r": -51.89869857265525
+      },
+      "trend": {
+        "macd": 0.7072978155591443,
+        "macd_signal": 0.5518837743359519,
+        "macd_histogram": 0.15541404122319236,
+        "macd_bullish": 1,
+        "macd_cross_up": 0,
+        "adx": 18.05589925736515,
+        "adx_strong": 0,
+        "plus_di": 36.93752013715989,
+        "minus_di": 24.468697434868652,
+        "di_bullish": 1
+      },
+      "volatility": {
+        "bb_upper": 93.59539468575235,
+        "bb_middle": 90.28405243069315,
+        "bb_lower": 86.97271017563395,
+        "bb_width": 0.07335386850520838,
+        "bb_position": 0.6173339170880895,
+        "atr": 1.4412270813231995,
+        "atr_percent": 1.5827030392701515,
+        "volatility_high": 0
+      },
+      "volume": {
+        "volume": 2853751.0,
+        "volume_sma": 2819640.6,
+        "volume_ratio": 1.0120974283034512,
+        "obv": -21930246.0,
+        "obv_slope": -530476.2,
+        "ad": 22369529.19861318,
+        "adosc": 260065.34618399292,
+        "volume_spike": 0
+      },
+      "patterns": {
+        "cdl_doji": 0,
+        "cdl_hammer": 0,
+        "cdl_engulfing": 0,
+        "cdl_morningstar": 0,
+        "cdl_three_soldiers": 0
+      },
+      "structure": {
+        "pivot": 91.32186989262034,
+        "r1": 91.49660781254124,
+        "r2": 91.93209767917857,
+        "s1": 90.88638002598302,
+        "s2": 90.71164210606211,
+        "daily_range": 0.6102277865582266,
+        "close_position": -0.14095396619123735
+      }
+    }
+  },
+  {
+    "pnl_percentage": -1.48,
+    "indicators_at_entry": {
+      "price_action": {
+        "sma_20": 90.34443781182443,
+        "sma_50": 89.59097206205617,
+        "sma_200": 0.0,
+        "ema_9": 89.26422900683812,
+        "ema_21": 89.67949588671183,
+        "price_above_sma20": 0,
+        "price_above_sma50": 0,
+        "price_above_sma200": 1
+      },
+      "momentum": {
+        "rsi": 45.264137283905235,
+        "rsi_oversold": 0,
+        "rsi_overbought": 0,
+        "stoch_k": 20.87861753911356,
+        "stoch_d": 19.281818414890335,
+        "cci": -98.49266373733222,
+        "mfi": 37.02635159875215,
+        "williams_r": -79.12138246088644
+      },
+      "trend": {
+        "macd": -0.2958050840792339,
+        "macd_signal": -0.06093216110032005,
+        "macd_histogram": -0.23487292297891385,
+        "macd_bullish": 0,
+        "macd_cross_up": 0,
+        "adx": 13.45681882418307,
+        "adx_strong": 0,
+        "plus_di": 33.72831037284248,
+        "minus_di": 30.191108175732616,
+        "di_bullish": 1
+      },
+      "volatility": {
+        "bb_upper": 93.19500010264623,
+        "bb_middle": 90.34443781182443,
+        "bb_lower": 87.49387552100264,
+        "bb_width": 0.06310432296361497,
+        "bb_position": 0.20532275120545324,
+        "atr": 1.4085450576526368,
+        "atr_percent": 1.5886244368835931,
+        "volatility_high": 0
+      },
+      "volume": {
+        "volume": 2410822.0,
+        "volume_sma": 2792386.4,
+        "volume_ratio": 0.8633554439313986,
+        "obv": -39130221.0,
+        "obv_slope": -1302023.8,
+        "ad": 26865975.384627737,
+        "adosc": 2576859.771386545,
+        "volume_spike": 0
+      },
+      "patterns": {
+        "cdl_doji": 0,
+        "cdl_hammer": 0,
+        "cdl_engulfing": 0,
+        "cdl_morningstar": 0,
+        "cdl_three_soldiers": 0
+      },
+      "structure": {
+        "pivot": 88.39666724442525,
+        "r1": 89.15298119610996,
+        "r2": 89.64151628714914,
+        "s1": 87.90813215338606,
+        "s2": 87.15181820170135,
+        "daily_range": 1.2448490427238994,
+        "close_position": 0.8226642566148865
+      }
+    }
+  },
+  {
+    "pnl_percentage": 5.69,
+    "indicators_at_entry": {
+      "price_action": {
+        "sma_20": 88.69893954790112,
+        "sma_50": 89.17460524052747,
+        "sma_200": 0.0,
+        "ema_9": 88.07500584125084,
+        "ema_21": 88.72666057988782,
+        "price_above_sma20": 0,
+        "price_above_sma50": 0,
+        "price_above_sma200": 1
+      },
+      "momentum": {
+        "rsi": 44.76003862759502,
+        "rsi_oversold": 0,
+        "rsi_overbought": 0,
+        "stoch_k": 39.48546667629766,
+        "stoch_d": 26.720023111996046,
+        "cci": -69.92853056265162,
+        "mfi": 42.13317152631273,
+        "williams_r": -60.51453332370234
+      },
+      "trend": {
+        "macd": -0.6068245024273153,
+        "macd_signal": -0.4410191094709524,
+        "macd_histogram": -0.16580539295636293,
+        "macd_bullish": 0,
+        "macd_cross_up": 0,
+        "adx": 9.89426074275525,
+        "adx_strong": 0,
+        "plus_di": 32.12770033291834,
+        "minus_di": 30.274673028001654,
+        "di_bullish": 1
+      },
+      "volatility": {
+        "bb_upper": 90.42721647816506,
+        "bb_middle": 88.69893954790112,
+        "bb_lower": 86.97066261763717,
+        "bb_width": 0.038969506040838375,
+        "bb_position": 0.23426410526094626,
+        "atr": 1.413141030143146,
+        "atr_percent": 1.6098592435253312,
+        "volatility_high": 0
+      },
+      "volume": {
+        "volume": 2245077.0,
+        "volume_sma": 2744254.7,
+        "volume_ratio": 0.8181008125812811,
+        "obv": -32254674.0,
+        "obv_slope": -449381.4,
+        "ad": 25577016.494099267,
+        "adosc": -147099.1046062596,
+        "volume_spike": 0
+      },
+      "patterns": {
+        "cdl_doji": 0,
+        "cdl_hammer": 0,
+        "cdl_engulfing": 0,
+        "cdl_morningstar": 0,
+        "cdl_three_soldiers": 0
+      },
+      "structure": {
+        "pivot": 87.9569982432803,
+        "r1": 88.44425962560679,
+        "r2": 89.1081101361536,
+        "s1": 87.29314773273349,
+        "s2": 86.805886350407,
+        "daily_range": 1.1511118928733026,
+        "close_position": 0.26988884054593165
+      }
+    }
+  },
+  {
+    "pnl_percentage": -0.3,
+    "indicators_at_entry": {
+      "price_action": {
+        "sma_20": 88.34945225105723,
+        "sma_50": 89.27421571290014,
+        "sma_200": 0.0,
+        "ema_9": 88.66699998938648,
+        "ema_21": 88.62038587560941,
+        "price_above_sma20": 1,
+        "price_above_sma50": 0,
+        "price_above_sma200": 1
+      },
+      "momentum": {
+        "rsi": 52.38040696681065,
+        "rsi_oversold": 0,
+        "rsi_overbought": 0,
+        "stoch_k": 74.26451600455502,
+        "stoch_d": 74.20899098154142,
+        "cci": 76.84612257963602,
+        "mfi": 51.44356099169121,
+        "williams_r": -25.73548399544498
+      },
+      "trend": {
+        "macd": -0.10331496524480599,
+        "macd_signal": -0.3218461320084564,
+        "macd_histogram": 0.21853116676365042,
+        "macd_bullish": 1,
+        "macd_cross_up": 0,
+        "adx": 10.319145590679925,
+        "adx_strong": 0,
+        "plus_di": 34.382701278715864,
+        "minus_di": 27.083429936545876,
+        "di_bullish": 1
+      },
+      "volatility": {
+        "bb_upper": 90.06579418212358,
+        "bb_middle": 88.34945225105723,
+        "bb_lower": 86.63311031999088,
+        "bb_width": 0.03885348210624168,
+        "bb_position": 0.7407925254829488,
+        "atr": 1.3939494872000184,
+        "atr_percent": 1.5631439216136702,
+        "volatility_high": 0
+      },
+      "volume": {
+        "volume": 4746169.0,
+        "volume_sma": 2917355.95,
+        "volume_ratio": 1.6268734708220982,
+        "obv": -19816526.0,
+        "obv_slope": 825294.0,
+        "ad": 20000002.471932407,
+        "adosc": -621867.1184688397,
+        "volume_spike": 1
+      },
+      "patterns": {
+        "cdl_doji": 0,
+        "cdl_hammer": 0,
+        "cdl_engulfing": 0,
+        "cdl_morningstar": 0,
+        "cdl_three_soldiers": 0
+      },
+      "structure": {
+        "pivot": 89.14154265292257,
+        "r1": 89.91394146477164,
+        "r2": 90.65186606213857,
+        "s1": 88.40361805555564,
+        "s2": 87.63121924370657,
+        "daily_range": 1.5103234092159994,
+        "close_position": 0.534238575266522
+      }
+    }
+  },
+  {
+    "pnl_percentage": 10.35,
+    "indicators_at_entry": {
+      "price_action": {
+        "sma_20": 89.64805206961395,
+        "sma_50": 89.65575793153579,
+        "sma_200": 0.0,
+        "ema_9": 91.47501046065292,
+        "ema_21": 90.2768889303986,
+        "price_above_sma20": 1,
+        "price_above_sma50": 1,
+        "price_above_sma200": 1
+      },
+      "momentum": {
+        "rsi": 60.91680288684349,
+        "rsi_oversold": 0,
+        "rsi_overbought": 0,
+        "stoch_k": 72.88374734357532,
+        "stoch_d": 82.9984043434888,
+        "cci": 130.36643061156948,
+        "mfi": 65.825557825262,
+        "williams_r": -27.116252656424678
+      },
+      "trend": {
+        "macd": 0.9825862009682282,
+        "macd_signal": 0.49196155787518414,
+        "macd_histogram": 0.4906246430930441,
+        "macd_bullish": 1,
+        "macd_cross_up": 0,
+        "adx": 15.011550095550694,
+        "adx_strong": 0,
+        "plus_di": 37.709531890617384,
+        "minus_di": 22.942544932464862,
+        "di_bullish": 1
+      },
+      "volatility": {
+        "bb_upper": 93.31555763977842,
+        "bb_middle": 89.64805206961395,
+        "bb_lower": 85.98054649944949,
+        "bb_width": 0.08182008388350827,
+        "bb_position": 0.8863666057592833,
+        "atr": 1.4635701598739785,
+        "atr_percent": 1.5825450171006477,
+        "volatility_high": 0
+      },
+      "volume": {
+        "volume": 2300035.0,
+        "volume_sma": 3239591.5,
+        "volume_ratio": 0.7099768597367909,
+        "obv": -10726262.0,
+        "obv_slope": 644124.0,
+        "ad": 26990885.32675217,
+        "adosc": 1815030.927371107,
+        "volume_spike": 0
+      },
+      "patterns": {
+        "cdl_doji": 0,
+        "cdl_hammer": 0,
+        "cdl_engulfing": 0,
+        "cdl_morningstar": 0,
+        "cdl_three_soldiers": 0
+      },
+      "structure": {
+        "pivot": 92.55355049954532,
+        "r1": 92.9785581993102,
+        "r2": 93.47506097151101,
+        "s1": 92.05704772734451,
+        "s2": 91.63204002757963,
+        "daily_range": 0.9215104719656892,
+        "close_position": 0.38362301686582184
+      }
+    }
+  },
+  {
+    "pnl_percentage": 9.02,
+    "indicators_at_entry": {
+      "price_action": {
+        "sma_20": 91.53143648692202,
+        "sma_50": 89.7731693353917,
+        "sma_200": 0.0,
+        "ema_9": 92.87428705899957,
+        "ema_21": 91.66790303041402,
+        "price_above_sma20": 1,
+        "price_above_sma50": 1,
+        "price_above_sma200": 1
+      },
+      "momentum": {
+        "rsi": 70.95197905503765,
+        "rsi_oversold": 0,
+        "rsi_overbought": 1,
+        "stoch_k": 86.3185582506864,
+        "stoch_d": 76.97280997106647,
+        "cci": 198.422092224011,
+        "mfi": 77.62161955267499,
+        "williams_r": -13.68144174931361
+      },
+      "trend": {
+        "macd": 1.1378329953962236,
+        "macd_signal": 0.828820999860085,
+        "macd_histogram": 0.3090119955361387,
+        "macd_bullish": 1,
+        "macd_cross_up": 0,
+        "adx": 17.563664762596584,
+        "adx_strong": 0,
+        "plus_di": 42.142517500516306,
+        "minus_di": 16.267497932116363,
+        "di_bullish": 1
+      },
+      "volatility": {
+        "bb_upper": 94.98223431171795,
+        "bb_middle": 91.53143648692202,
+        "bb_lower": 88.08063866212609,
+        "bb_width": 0.07540136934896627,
+        "bb_position": 1.0991642429929962,
+        "atr": 1.5151730381737283,
+        "atr_percent": 1.5838052457588316,
+        "volatility_high": 0
+      },
+      "volume": {
+        "volume": 4489443.0,
+        "volume_sma": 3213738.45,
+        "volume_ratio": 1.3969534452935957,
+        "obv": 11073575.0,
+        "obv_slope": 2718543.8,
+        "ad": 26794379.098383177,
+        "adosc": -521716.7174402401,
+        "volume_spike": 0
+      },
+      "patterns": {
+        "cdl_doji": 0,
+        "cdl_hammer": 0,
+        "cdl_engulfing": 0,
+        "cdl_morningstar": 0,
+        "cdl_three_soldiers": 0
+      },
+      "structure": {
+        "pivot": 95.76400907116745,
+        "r1": 96.45328169043927,
+        "r2": 97.23993756112505,
+        "s1": 94.97735320048167,
+        "s2": 94.28808058120985,
+        "daily_range": 1.475928489957596,
+        "close_position": 0.4010284860581903
+      }
+    }
+  },
+  {
+    "pnl_percentage": -4.93,
+    "indicators_at_entry": {
+      "price_action": {
+        "sma_20": 93.77046774193752,
+        "sma_50": 91.02616990358104,
+        "sma_200": 0.0,
+        "ema_9": 94.88880829593094,
+        "ema_21": 93.88471645289532,
+        "price_above_sma20": 0,
+        "price_above_sma50": 1,
+        "price_above_sma200": 1
+      },
+      "momentum": {
+        "rsi": 50.350833738262914,
+        "rsi_oversold": 0,
+        "rsi_overbought": 0,
+        "stoch_k": 38.386272351566056,
+        "stoch_d": 64.0398534396664,
+        "cci": -5.001244205435647,
+        "mfi": 60.32738491241014,
+        "williams_r": -61.613727648433944
+      },
+      "trend": {
+        "macd": 1.2193613610372864,
+        "macd_signal": 1.3516252930019064,
+        "macd_histogram": -0.13226393196461994,
+        "macd_bullish": 0,
+        "macd_cross_up": 0,
+        "adx": 25.115956574577602,
+        "adx_strong": 1,
+        "plus_di": 28.147454597763556,
+        "minus_di": 21.732482754157946,
+        "di_bullish": 1
+      },
+      "volatility": {
+        "bb_upper": 97.78000055397726,
+        "bb_middle": 93.77046774193752,
+        "bb_lower": 89.76093492989779,
+        "bb_width": 0.0855180294732929,
+        "bb_position": 0.46220227654746204,
+        "atr": 1.4651473034089213,
+        "atr_percent": 1.5675495917080131,
+        "volatility_high": 0
+      },
+      "volume": {
+        "volume": 3114785.0,
+        "volume_sma": 3118403.85,
+        "volume_ratio": 0.9988395184927699,
+        "obv": 13000315.0,
+        "obv_slope": 682740.4,
+        "ad": 22418303.782241706,
+        "adosc": -1339736.467506554,
+        "volume_spike": 0
+      },
+      "patterns": {
+        "cdl_doji": 0,
+        "cdl_hammer": 0,
+        "cdl_engulfing": 0,
+        "cdl_morningstar": 0,
+        "cdl_three_soldiers": 0
+      },
+      "structure": {
+        "pivot": 93.67393793652099,
+        "r1": 93.93563417886898,
+        "r2": 94.40390304060715,
+        "s1": 93.20566907478282,
+        "s2": 92.94397283243482,
+        "daily_range": 0.7299651040861619,
+        "close_position": 0.07551542210614454
+      }
+    }
+  },
+  {
+    "pnl_percentage": -4.51,
+    "indicators_at_entry": {
+      "price_action": {
+        "sma_20": 94.32077204479502,
+        "sma_50": 92.02190233414926,
+        "sma_200": 92.11031798825134,
+        "ema_9": 93.19278258094258,
+        "ema_21": 93.43277346248298,
+        "price_above_sma20": 0,
+        "price_above_sma50": 1,
+        "price_above_sma200": 1
+      },
+      "momentum": {
+        "rsi": 43.81582957542471,
+        "rsi_oversold": 0,
+        "rsi_overbought": 0,
+        "stoch_k": 20.65521215954958,
+        "stoch_d": 17.330954090210252,
+        "cci": -143.41894229278782,
+        "mfi": 50.23008862715537,
+        "williams_r": -79.34478784045042
+      },
+      "trend": {
+        "macd": 0.05405287195111441,
+        "macd_signal": 0.45536309802535613,
+        "macd_histogram": -0.4013102260742417,
+        "macd_bullish": 0,
+        "macd_cross_up": 0,
+        "adx": 16.035638493475695,
+        "adx_strong": 0,
+        "plus_di": 24.287513921030992,
+        "minus_di": 30.998802785837086,
+        "di_bullish": 0
+      },
+      "volatility": {
+        "bb_upper": 96.88554508394428,
+        "bb_middle": 94.32077204479502,
+        "bb_lower": 91.75599900564576,
+        "bb_width": 0.054384055252032736,
+        "bb_position": 0.09847997248461325,
+        "atr": 1.3601185979590693,
+        "atr_percent": 1.4742050161063296,
+        "volatility_high": 0
+      },
+      "volume": {
+        "volume": 3786267.0,
+        "volume_sma": 2971091.85,
+        "volume_ratio": 1.2743688822679784,
+        "obv": 25526474.0,
+        "obv_slope": -234639.8,
+        "ad": 9772846.120762661,
+        "adosc": -2890611.257605253,
+        "volume_spike": 0
+      },
+      "patterns": {
+        "cdl_doji": 0,
+        "cdl_hammer": 0,
+        "cdl_engulfing": 0,
+        "cdl_morningstar": 0,
+        "cdl_three_soldiers": 0
+      },
+      "structure": {
+        "pivot": 91.82906968611921,
+        "r1": 92.65878469838995,
+        "r2": 93.05641283448476,
+        "s1": 91.4314415500244,
+        "s2": 90.60172653775366,
+        "daily_range": 1.2273431483655486,
+        "close_position": 1.0280758809197115
+      }
+    }
+  },
+  {
+    "pnl_percentage": 0.85,
+    "indicators_at_entry": {
+      "price_action": {
+        "sma_20": 93.59186075452232,
+        "sma_50": 93.12313330496707,
+        "sma_200": 91.67180093247113,
+        "ema_9": 94.42561511451484,
+        "ema_21": 93.89116190541186,
+        "price_above_sma20": 1,
+        "price_above_sma50": 1,
+        "price_above_sma200": 1
+      },
+      "momentum": {
+        "rsi": 68.03266680296721,
+        "rsi_oversold": 0,
+        "rsi_overbought": 0,
+        "stoch_k": 87.60659481674087,
+        "stoch_d": 74.07458229241333,
+        "cci": 361.58031058442464,
+        "mfi": 68.49116570864456,
+        "williams_r": -12.393405183259132
+      },
+      "trend": {
+        "macd": 0.4555305544465966,
+        "macd_signal": 0.1808620305003132,
+        "macd_histogram": 0.27466852394628344,
+        "macd_bullish": 1,
+        "macd_cross_up": 1,
+        "adx": 13.446247326447374,
+        "adx_strong": 0,
+        "plus_di": 43.48356243683246,
+        "minus_di": 21.536559503416072,
+        "di_bullish": 1
+      },
+      "volatility": {
+        "bb_upper": 96.0353219453404,
+        "bb_middle": 93.59186075452232,
+        "bb_lower": 91.14839956370423,
+        "bb_width": 0.05221524972618983,
+        "bb_position": 1.4005394834785205,
+        "atr": 1.619454777852059,
+        "atr_percent": 1.6526275186706814,
+        "volatility_high": 0
+      },
+      "volume": {
+        "volume": 3891005.0,
+        "volume_sma": 2985394.75,
+        "volume_ratio": 1.3033469024489976,
+        "obv": 44674212.0,
+        "obv_slope": 2875698.6,
+        "ad": -779089.8345108628,
+        "adosc": -430499.91681571386,
+        "volume_spike": 0
+      },
+      "patterns": {
+        "cdl_doji": 0,
+        "cdl_hammer": 0,
+        "cdl_engulfing": 0,
+        "cdl_morningstar": 0,
+        "cdl_three_soldiers": 0
+      },
+      "structure": {
+        "pivot": 98.13813227041912,
+        "r1": 98.83665084946672,
+        "r2": 99.68057438705284,
+        "s1": 97.294208732833,
+        "s2": 96.5956901537854,
+        "daily_range": 1.5424421166337225,
+        "close_position": 0.3585960306349684
+      }
+    }
+  },
+  {
+    "pnl_percentage": 1.38,
+    "indicators_at_entry": {
+      "price_action": {
+        "sma_20": 97.21391942445928,
+        "sma_50": 95.04824927608739,
+        "sma_200": 91.668821713173,
+        "ema_9": 99.95768640615634,
+        "ema_21": 98.00752340185628,
+        "price_above_sma20": 1,
+        "price_above_sma50": 1,
+        "price_above_sma200": 1
+      },
+      "momentum": {
+        "rsi": 65.1584287938399,
+        "rsi_oversold": 0,
+        "rsi_overbought": 0,
+        "stoch_k": 80.29951059032136,
+        "stoch_d": 81.64780982245178,
+        "cci": 60.04504105210626,
+        "mfi": 79.54145513895959,
+        "williams_r": -19.700489409678646
+      },
+      "trend": {
+        "macd": 1.9952693475180752,
+        "macd_signal": 1.7320441850215347,
+        "macd_histogram": 0.2632251624965405,
+        "macd_bullish": 1,
+        "macd_cross_up": 0,
+        "adx": 26.480865487358273,
+        "adx_strong": 1,
+        "plus_di": 33.8987225544548,
+        "minus_di": 19.13372069049168,
+        "di_bullish": 1
+      },
+      "volatility": {
+        "bb_upper": 104.27845492250619,
+        "bb_middle": 97.21391942445928,
+        "bb_lower": 90.14938392641237,
+        "bb_width": 0.14533999945422327,
+        "bb_position": 0.7181967021955259,
+        "atr": 1.4814973498003916,
+        "atr_percent": 1.4771127456250561,
+        "volatility_high": 0
+      },
+      "volume": {
+        "volume": 2998197.0,
+        "volume_sma": 2713175.15,
+        "volume_ratio": 1.1050510321827178,
+        "obv": 76503746.0,
+        "obv_slope": -582943.8,
+        "ad": -12879789.582916263,
+        "adosc": -164296.62157521397,
+        "volume_spike": 0
+      },
+      "patterns": {
+        "cdl_doji": 0,
+        "cdl_hammer": 0,
+        "cdl_engulfing": 0,
+        "cdl_morningstar": 0,
+        "cdl_three_soldiers": 0
+      },
+      "structure": {
+        "pivot": 100.32209633879211,
+        "r1": 100.90566846307658,
+        "r2": 101.51450080525979,
+        "s1": 99.7132639966089,
+        "s2": 99.12969187232443,
+        "daily_range": 1.1924044664676785,
+        "close_position": 0.4682235953373139
+      }
+    }
+  },
+  {
+    "pnl_percentage": 4.86,
+    "indicators_at_entry": {
+      "price_action": {
+        "sma_20": 100.41519105523771,
+        "sma_50": 96.67663513229334,
+        "sma_200": 91.87408925708107,
+        "ema_9": 99.8713459943326,
+        "ema_21": 99.29190134649532,
+        "price_above_sma20": 0,
+        "price_above_sma50": 1,
+        "price_above_sma200": 1
+      },
+      "momentum": {
+        "rsi": 52.92971202569111,
+        "rsi_oversold": 0,
+        "rsi_overbought": 0,
+        "stoch_k": 30.693342385620184,
+        "stoch_d": 24.213940733609224,
+        "cci": -60.83199718132964,
+        "mfi": 42.580460985559924,
+        "williams_r": -69.30665761437982
+      },
+      "trend": {
+        "macd": 0.9775312824017988,
+        "macd_signal": 1.3989520502758905,
+        "macd_histogram": -0.4214207678740918,
+        "macd_bullish": 0,
+        "macd_cross_up": 0,
+        "adx": 17.56028024391372,
+        "adx_strong": 0,
+        "plus_di": 30.41041576539949,
+        "minus_di": 28.72630829118658,
+        "di_bullish": 1
+      },
+      "volatility": {
+        "bb_upper": 102.43734043102901,
+        "bb_middle": 100.41519105523771,
+        "bb_lower": 98.39304167944641,
+        "bb_width": 0.04027576613739509,
+        "bb_position": 0.2768426663633193,
+        "atr": 1.634279305169338,
+        "atr_percent": 1.6422825400094279,
+        "volatility_high": 0
+      },
+      "volume": {
+        "volume": 3551314.0,
+        "volume_sma": 2646774.4,
+        "volume_ratio": 1.341751680838382,
+        "obv": 90726464.0,
+        "obv_slope": -819170.6,
+        "ad": -26465740.92556867,
+        "adosc": 236345.57458696142,
+        "volume_spike": 0
+      },
+      "patterns": {
+        "cdl_doji": 0,
+        "cdl_hammer": 0,
+        "cdl_engulfing": 0,
+        "cdl_morningstar": 0,
+        "cdl_three_soldiers": 0
+      },
+      "structure": {
+        "pivot": 99.67979936347614,
+        "r1": 100.09859801805666,
+        "r2": 100.68451990670893,
+        "s1": 99.09387747482387,
+        "s2": 98.67507882024334,
+        "daily_range": 1.0047205432327928,
+        "close_position": 0.2504929576725715
+      }
+    }
+  },
+  {
+    "pnl_percentage": 3.42,
+    "indicators_at_entry": {
+      "price_action": {
+        "sma_20": 99.8461156505243,
+        "sma_50": 97.4785084395221,
+        "sma_200": 92.15267833841335,
+        "ema_9": 99.42725401922088,
+        "ema_21": 99.35484191456922,
+        "price_above_sma20": 0,
+        "price_above_sma50": 1,
+        "price_above_sma200": 1
+      },
+      "momentum": {
+        "rsi": 50.36520181537579,
+        "rsi_oversold": 0,
+        "rsi_overbought": 0,
+        "stoch_k": 46.22137602945355,
+        "stoch_d": 43.87136266134032,
+        "cci": -45.94581037308716,
+        "mfi": 56.448376106254,
+        "williams_r": -53.77862397054645
+      },
+      "trend": {
+        "macd": 0.32162329943199097,
+        "macd_signal": 0.5790411091787331,
+        "macd_histogram": -0.2574178097467421,
+        "macd_bullish": 0,
+        "macd_cross_up": 0,
+        "adx": 11.85087422388149,
+        "adx_strong": 0,
+        "plus_di": 25.991011712820722,
+        "minus_di": 31.68397361826335,
+        "di_bullish": 0
+      },
+      "volatility": {
+        "bb_upper": 102.07725664217463,
+        "bb_middle": 99.8461156505243,
+        "bb_lower": 97.61497465887396,
+        "bb_width": 0.04469159320047358,
+        "bb_position": 0.35404514466991227,
+        "atr": 1.579879658529222,
+        "atr_percent": 1.5927037278242497,
+        "volatility_high": 0
+      },
+      "volume": {
+        "volume": 3994919.0,
+        "volume_sma": 2823991.05,
+        "volume_ratio": 1.4146358572914033,
+        "obv": 94687246.0,
+        "obv_slope": 520820.2,
+        "ad": -12699435.595684942,
+        "adosc": 3323429.2802059483,
+        "volume_spike": 0
+      },
+      "patterns": {
+        "cdl_doji": 0,
+        "cdl_hammer": 0,
+        "cdl_engulfing": 0,
+        "cdl_morningstar": 0,
+        "cdl_three_soldiers": 0
+      },
+      "structure": {
+        "pivot": 99.13857994259463,
+        "r1": 99.69263305987951,
+        "r2": 100.19044219054948,
+        "s1": 98.64077081192467,
+        "s2": 98.08671769463979,
+        "daily_range": 1.051862247954844,
+        "close_position": 0.5802063008596909
+      }
+    }
+  }
+]

@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+pandas
+numpy
+scikit-learn
+pydantic
+joblib
+ta==0.10.2
+python-dotenv==1.0.1
+yfinance==0.2.43
+streamlit==1.37.0
+robin-stocks==3.0.6
